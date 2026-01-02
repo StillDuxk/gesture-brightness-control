@@ -1,0 +1,6 @@
+Python 3.10
+opencv-python
+numpy
+ultralytics
+mediapipe==0.10.9
+screen-brightness-control
